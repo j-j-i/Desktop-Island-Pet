@@ -108,7 +108,8 @@ export function deriveWorld(events, { note = '', judgement = {}, source = {} } =
     const first = mine[0], last = mine[mine.length - 1];
     for (const p of parts) p.items = normItems([...(p === first ? own : []), ...itemsUnder(p.eventIds), ...(p === last ? leftItems : [])]);
     if (leftN) lines.push(`${lead.title || lead.id}：${leftN} 件没分进前几处，物件归到「${last?.title}」`);
-    return { key: lead.id, title: lead.title || lead.id, eventIds: rs.map((r) => r.id), tone, count: all.size, parts };
+    // style：顶层大事上可选的画法（现在只有 castle：街角的楼画成石头厅堂），原样带进 world.json
+    return { key: lead.id, title: lead.title || lead.id, eventIds: rs.map((r) => r.id), tone, count: all.size, parts, ...(lead.style ? { style: lead.style } : {}) };
   });
   const inWorld = union(top.flatMap((g) => g.rs.map((r) => r.id)));
   const total = ok.length;

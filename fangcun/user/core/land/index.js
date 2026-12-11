@@ -12,11 +12,12 @@ import { buildFarm } from './farm.js';
 import { buildHouse, isFamily } from './house.js';
 import { buildFlat } from './flat.js';
 import { buildHarbor } from './harbor.js';
+import { buildCastleLake } from './castlelake.js';
 
 export const LANDFORM = { street: 'town', beach: 'island', snow_mountain: 'mountain', meadow: 'farm', room: 'house', track: 'lake', forest: 'town' };
-const FORM_WORD = { town: '山城', island: '海岛', mountain: '大雪山', farm: '田园', house: '大屋', flat: '城里的一套', lake: '环湖', harbor: '港口小镇' };
+const FORM_WORD = { castle: 'Castle Lake', town: '山城', island: '海岛', mountain: '大雪山', farm: '田园', house: '大屋', flat: '城里的一套', lake: '环湖', harbor: '港口小镇' };
 const TONE_WORD = { street: '街角', room: '室内房间', snow_mountain: '雪山', beach: '海边', forest: '森林', meadow: '草地', track: '运动场' };
-const BUILDERS = { island: buildIsland, lake: buildLake, mountain: buildMountain, farm: buildFarm, house: buildHouse, flat: buildFlat, harbor: buildHarbor };
+const BUILDERS = { castle: buildCastleLake, island: buildIsland, lake: buildLake, mountain: buildMountain, farm: buildFarm, house: buildHouse, flat: buildFlat, harbor: buildHarbor };
 
 const merge = (a, r) => ({ ...a, parts: [...(a.parts || []), ...(r.parts || [])], count: (a.count || 0) + (r.count || 0), merged: [...(a.merged || [a]), r] });
 
@@ -36,6 +37,8 @@ export function planLand(world) {
   }
   // 街角那件最大、另一件是海边：楼沿着码头站成一排（港口小镇），不再是后左一块高台
   if (main.tone === 'street' && extras.beach) form = 'harbor';
+  // style castle on the biggest matter (a school of magic): its own landform, Castle Lake (castlelake.js)
+  if (main.style === 'castle') form = 'castle';
   // 室内房间最大：家里有孩子（婴儿床、玩具、推车）或狗是带院子的大屋，没有是城里一栋公寓楼里的一套
   if (form === 'house' && !isFamily(main)) form = 'flat';
   lines.unshift(`这是${form === 'flat' ? '' : '一座'}${FORM_WORD[form]}（最大的那件：${label(main)}，${TONE_WORD[main.tone] || main.tone}，${main.count} 件）${Object.entries(extras).map(([t, r]) => `；${label(r)}（${TONE_WORD[t]}，${r.count} 件）改它的一部分`).join('')}`);

@@ -1,0 +1,173 @@
+{
+ "version": 1,
+ "source": {
+  "fictional": true,
+  "from": "matters.json",
+  "derived": true,
+  "note": "Wren, a fourth-year student at a school of magic in the highlands"
+ },
+ "layout": "place",
+ "regions": [
+  {
+   "key": "m001",
+   "title": "Fourth year at Thornvale School of Magic, 2026–27",
+   "eventIds": [
+    "m001"
+   ],
+   "tone": "street",
+   "count": 44,
+   "parts": [
+    {
+     "key": "m002",
+     "title": "Classes this year: potions, spellcraft, herb lore, star charts",
+     "eventIds": [
+      "m002"
+     ],
+     "count": 19,
+     "items": [
+      {
+       "kind": "greenhouse"
+      },
+      {
+       "kind": "mushrooms"
+      }
+     ]
+    },
+    {
+     "key": "m021",
+     "title": "The great library: study, research and the restricted shelves",
+     "eventIds": [
+      "m021"
+     ],
+     "count": 13,
+     "items": []
+    },
+    {
+     "key": "m034",
+     "title": "Broomstick sport: playing seeker for the house team",
+     "eventIds": [
+      "m034"
+     ],
+     "count": 11,
+     "items": [
+      {
+       "kind": "landmark",
+       "name": "goal_hoops"
+      }
+     ]
+    }
+   ],
+   "style": "castle"
+  },
+  {
+   "key": "m050",
+   "title": "The highlands around the castle: mountain walks and the old fortress",
+   "eventIds": [
+    "m050"
+   ],
+   "tone": "snow_mountain",
+   "count": 31,
+   "parts": [
+    {
+     "key": "m067",
+     "title": "The black lake below the castle",
+     "eventIds": [
+      "m067"
+     ],
+     "count": 14,
+     "items": [
+      {
+       "kind": "landmark",
+       "name": "wizard_castle"
+      },
+      {
+       "kind": "boat"
+      }
+     ]
+    },
+    {
+     "key": "m056",
+     "title": "Winter walks in the snowy hills",
+     "eventIds": [
+      "m056"
+     ],
+     "count": 6,
+     "items": [
+      {
+       "kind": "ski_mountain"
+      }
+     ]
+    },
+    {
+     "key": "m051",
+     "title": "The owl tower and my owl, Pip",
+     "eventIds": [
+      "m051"
+     ],
+     "count": 5,
+     "items": [
+      {
+       "kind": "landmark",
+       "name": "owl_tower"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "m045",
+   "title": "The house common room and my dormitory in the east tower",
+   "eventIds": [
+    "m045"
+   ],
+   "tone": "room",
+   "count": 13,
+   "parts": [
+    {
+     "key": "m089",
+     "title": "My cat Moss, who sleeps on the common-room armchair",
+     "eventIds": [
+      "m089"
+     ],
+     "count": 3,
+     "items": [
+      {
+       "kind": "curtains"
+      },
+      {
+       "kind": "ceiling_light"
+      },
+      {
+       "kind": "cat"
+      }
+     ]
+    },
+    {
+     "key": "m092",
+     "title": "My own little book corner by the dormitory window",
+     "eventIds": [
+      "m092"
+     ],
+     "count": 3,
+     "items": [
+      {
+       "kind": "bookshelf"
+      }
+     ]
+    },
+    {
+     "key": "m046",
+     "title": "Sorting out the snoring roommate problem",
+     "eventIds": [
+      "m046"
+     ],
+     "count": 1,
+     "items": []
+    }
+   ]
+  }
+ ],
+ "ground": {
+  "count": 7
+ }
+}

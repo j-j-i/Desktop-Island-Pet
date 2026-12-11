@@ -5,6 +5,7 @@
 //   粒子：山顶的雪（只在那件大事里有滑雪时才有）、飘落的叶子和花瓣、瀑布底下的水花、烟囱的烟、屋里的浮尘
 //   小东西：池里的锦鲤、天上的鸟；灯笼和屋里的灯微微闪
 import * as THREE from 'three';
+import { addFlyers, addWalkers } from './walker.js';
 
 const toThree = (x, y, z) => [x, z, -y];
 const fract = (v) => v - Math.floor(v);
@@ -35,9 +36,11 @@ function points(count, place, colors, { size, opacity = 1, hd, blending = THREE.
   return p;
 }
 
-export function addLife(scene, meshes, world, { hd = false, lights = [] } = {}) {
+export function addLife(scene, meshes, world, { hd = false, lights = [], walkers = 0, walkerStyle = '' } = {}) {
   const time = { value: 0 };
   const updates = [];
+  const walk = addWalkers(scene, world, walkers, walkerStyle);
+  if (walk) updates.push(walk);
   const sz = (px) => (hd ? px * 2 : px);
   // ---------------------------------------------------------------- 风：叶子按高度摆
   for (const mesh of meshes) {
@@ -186,6 +189,8 @@ export function addLife(scene, meshes, world, { hd = false, lights = [] } = {}) 
           c.g.position.copy(p); c.g.rotation.y = ang;
         }
       });
+    } else if (a.kind === 'brooms') {
+      updates.push(addFlyers(scene, a));
     } else if (a.kind === 'birds') {
       const n = a.count || 3, [cx, cy, cz] = toThree(...a.at), birds = [];
       const mat = new THREE.MeshStandardMaterial({ color: '#3B3A44', roughness: 0.8, side: THREE.DoubleSide });

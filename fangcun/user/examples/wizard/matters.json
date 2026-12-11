@@ -1,0 +1,718 @@
+[
+ {
+  "id": "m001",
+  "title": "Fourth year at Thornvale School of Magic, 2026–27",
+  "state": "active",
+  "parent": null,
+  "progress": "Term started; exams in June",
+  "tone": "street",
+  "style": "castle"
+ },
+ {
+  "id": "m002",
+  "title": "Classes this year: potions, spellcraft, herb lore, star charts",
+  "state": "active",
+  "parent": "m001",
+  "progress": ""
+ },
+ {
+  "id": "m003",
+  "title": "Potion brewing with the cauldron master",
+  "state": "active",
+  "parent": "m002",
+  "progress": ""
+ },
+ {
+  "id": "m004",
+  "title": "Mastering the sleeping draught before midterms",
+  "state": "active",
+  "parent": "m003",
+  "progress": ""
+ },
+ {
+  "id": "m005",
+  "title": "Restocking moonroot and silverleaf for the potion kit",
+  "state": "active",
+  "parent": "m003",
+  "progress": ""
+ },
+ {
+  "id": "m006",
+  "title": "Brewing partner project with the boy from the north tower",
+  "state": "active",
+  "parent": "m003",
+  "progress": ""
+ },
+ {
+  "id": "m007",
+  "title": "Cauldron scorch marks: learning to control the flame",
+  "state": "active",
+  "parent": "m003",
+  "progress": ""
+ },
+ {
+  "id": "m008",
+  "title": "Potion exam in June: practising the seven-step brew",
+  "state": "active",
+  "parent": "m003",
+  "progress": ""
+ },
+ {
+  "id": "m009",
+  "title": "Spellcraft: wand work and charms",
+  "state": "active",
+  "parent": "m002",
+  "progress": ""
+ },
+ {
+  "id": "m010",
+  "title": "Levitation charm: finally steady at three metres",
+  "state": "active",
+  "parent": "m009",
+  "progress": ""
+ },
+ {
+  "id": "m011",
+  "title": "Light charm for night walks",
+  "state": "active",
+  "parent": "m009",
+  "progress": ""
+ },
+ {
+  "id": "m012",
+  "title": "Wand grip practice after the cracked-handle incident",
+  "state": "active",
+  "parent": "m009",
+  "progress": ""
+ },
+ {
+  "id": "m013",
+  "title": "Duelling club, Thursday evenings",
+  "state": "active",
+  "parent": "m009",
+  "progress": ""
+ },
+ {
+  "id": "m014",
+  "title": "Herb lore in the glasshouses",
+  "state": "active",
+  "parent": "m002",
+  "progress": "",
+  "items": [
+   "greenhouse"
+  ]
+ },
+ {
+  "id": "m015",
+  "title": "Looking after the screaming root seedlings",
+  "state": "active",
+  "parent": "m014",
+  "progress": ""
+ },
+ {
+  "id": "m016",
+  "title": "Collecting glow mushrooms by the forest edge",
+  "state": "active",
+  "parent": "m014",
+  "progress": "",
+  "items": [
+   "mushrooms"
+  ]
+ },
+ {
+  "id": "m017",
+  "title": "Herb lore essay on night-blooming plants",
+  "state": "active",
+  "parent": "m014",
+  "progress": ""
+ },
+ {
+  "id": "m018",
+  "title": "Star charts from the astronomy roof",
+  "state": "active",
+  "parent": "m002",
+  "progress": ""
+ },
+ {
+  "id": "m019",
+  "title": "Mapping the winter constellations",
+  "state": "active",
+  "parent": "m018",
+  "progress": ""
+ },
+ {
+  "id": "m020",
+  "title": "Midnight observation sessions, clear nights only",
+  "state": "active",
+  "parent": "m018",
+  "progress": ""
+ },
+ {
+  "id": "m021",
+  "title": "The great library: study, research and the restricted shelves",
+  "state": "active",
+  "parent": "m001",
+  "progress": ""
+ },
+ {
+  "id": "m022",
+  "title": "Research project: the history of the founding wizards",
+  "state": "active",
+  "parent": "m021",
+  "progress": ""
+ },
+ {
+  "id": "m023",
+  "title": "Weekly study group in the window alcove",
+  "state": "active",
+  "parent": "m021",
+  "progress": ""
+ },
+ {
+  "id": "m024",
+  "title": "Library card for the restricted section (waiting on permission)",
+  "state": "active",
+  "parent": "m021",
+  "progress": ""
+ },
+ {
+  "id": "m025",
+  "title": "Ancient runes reading list",
+  "state": "active",
+  "parent": "m021",
+  "progress": ""
+ },
+ {
+  "id": "m026",
+  "title": "Translating a runic map found in an old book",
+  "state": "active",
+  "parent": "m021",
+  "progress": ""
+ },
+ {
+  "id": "m027",
+  "title": "Copying notes for exam season",
+  "state": "active",
+  "parent": "m021",
+  "progress": ""
+ },
+ {
+  "id": "m028",
+  "title": "Borrowing the book of magical creatures",
+  "state": "active",
+  "parent": "m021",
+  "progress": ""
+ },
+ {
+  "id": "m029",
+  "title": "Late-night reading under the green lamps",
+  "state": "active",
+  "parent": "m021",
+  "progress": ""
+ },
+ {
+  "id": "m030",
+  "title": "Essay deadlines calendar for the term",
+  "state": "active",
+  "parent": "m021",
+  "progress": ""
+ },
+ {
+  "id": "m031",
+  "title": "Learning the library's moving-staircase shortcuts",
+  "state": "active",
+  "parent": "m021",
+  "progress": ""
+ },
+ {
+  "id": "m032",
+  "title": "Writing to the librarian about a lost volume",
+  "state": "active",
+  "parent": "m021",
+  "progress": ""
+ },
+ {
+  "id": "m033",
+  "title": "Bookbinding repairs for the old spell book",
+  "state": "active",
+  "parent": "m021",
+  "progress": ""
+ },
+ {
+  "id": "m034",
+  "title": "Broomstick sport: playing seeker for the house team",
+  "state": "active",
+  "parent": "m001",
+  "progress": "",
+  "items": [
+   {
+    "kind": "landmark",
+    "name": "goal_hoops"
+   }
+  ]
+ },
+ {
+  "id": "m035",
+  "title": "Morning flying practice before breakfast",
+  "state": "active",
+  "parent": "m034",
+  "progress": ""
+ },
+ {
+  "id": "m036",
+  "title": "New broom: saving up pocket money for a faster one",
+  "state": "active",
+  "parent": "m034",
+  "progress": ""
+ },
+ {
+  "id": "m037",
+  "title": "Team tryouts in September",
+  "state": "active",
+  "parent": "m034",
+  "progress": ""
+ },
+ {
+  "id": "m038",
+  "title": "Match against the river house in November",
+  "state": "active",
+  "parent": "m034",
+  "progress": ""
+ },
+ {
+  "id": "m039",
+  "title": "Learning the feint dive without crashing",
+  "state": "active",
+  "parent": "m034",
+  "progress": ""
+ },
+ {
+  "id": "m040",
+  "title": "Repairing the broom's tail twigs",
+  "state": "active",
+  "parent": "m034",
+  "progress": ""
+ },
+ {
+  "id": "m041",
+  "title": "Team strategy sessions in the changing room",
+  "state": "active",
+  "parent": "m034",
+  "progress": ""
+ },
+ {
+  "id": "m042",
+  "title": "Flying in the rain: grip gloves",
+  "state": "active",
+  "parent": "m034",
+  "progress": ""
+ },
+ {
+  "id": "m043",
+  "title": "Season final in May",
+  "state": "active",
+  "parent": "m034",
+  "progress": ""
+ },
+ {
+  "id": "m044",
+  "title": "Coaching first-years on Saturdays",
+  "state": "active",
+  "parent": "m034",
+  "progress": ""
+ },
+ {
+  "id": "m045",
+  "title": "The house common room and my dormitory in the east tower",
+  "state": "active",
+  "parent": null,
+  "progress": "",
+  "tone": "room",
+  "items": [
+   "curtains",
+   "ceiling_light"
+  ]
+ },
+ {
+  "id": "m046",
+  "title": "Sorting out the snoring roommate problem",
+  "state": "active",
+  "parent": "m045",
+  "progress": ""
+ },
+ {
+  "id": "m047",
+  "title": "Common-room chess tournament",
+  "state": "active",
+  "parent": "m045",
+  "progress": ""
+ },
+ {
+  "id": "m048",
+  "title": "Fireplace homework evenings",
+  "state": "active",
+  "parent": "m045",
+  "progress": ""
+ },
+ {
+  "id": "m049",
+  "title": "Birthday party for my best friend in March",
+  "state": "active",
+  "parent": "m045",
+  "progress": ""
+ },
+ {
+  "id": "m050",
+  "title": "The highlands around the castle: mountain walks and the old fortress",
+  "state": "active",
+  "parent": null,
+  "progress": "",
+  "tone": "snow_mountain",
+  "items": [
+   {
+    "kind": "landmark",
+    "name": "wizard_castle"
+   }
+  ]
+ },
+ {
+  "id": "m051",
+  "title": "The owl tower and my owl, Pip",
+  "state": "active",
+  "parent": "m050",
+  "progress": "",
+  "items": [
+   {
+    "kind": "landmark",
+    "name": "owl_tower"
+   }
+  ]
+ },
+ {
+  "id": "m052",
+  "title": "Sending weekly letters home by owl",
+  "state": "active",
+  "parent": "m051",
+  "progress": ""
+ },
+ {
+  "id": "m053",
+  "title": "Buying owl treats in the village",
+  "state": "active",
+  "parent": "m051",
+  "progress": ""
+ },
+ {
+  "id": "m054",
+  "title": "Pip's injured wing: taking her to the creature keeper",
+  "state": "active",
+  "parent": "m051",
+  "progress": ""
+ },
+ {
+  "id": "m055",
+  "title": "Climbing the owl tower stairs every morning",
+  "state": "active",
+  "parent": "m051",
+  "progress": ""
+ },
+ {
+  "id": "m056",
+  "title": "Winter walks in the snowy hills",
+  "state": "active",
+  "parent": "m050",
+  "progress": "",
+  "items": [
+   "ski_mountain"
+  ]
+ },
+ {
+  "id": "m057",
+  "title": "Winter trip to the mountain village",
+  "state": "active",
+  "parent": "m056",
+  "progress": ""
+ },
+ {
+  "id": "m058",
+  "title": "Snowball war with the river house",
+  "state": "active",
+  "parent": "m056",
+  "progress": ""
+ },
+ {
+  "id": "m059",
+  "title": "Finding the hidden waterfall above the castle",
+  "state": "active",
+  "parent": "m056",
+  "progress": ""
+ },
+ {
+  "id": "m060",
+  "title": "Hot chocolate at the mountain inn",
+  "state": "active",
+  "parent": "m056",
+  "progress": ""
+ },
+ {
+  "id": "m061",
+  "title": "Snowy-path route over the pass for the holidays",
+  "state": "active",
+  "parent": "m056",
+  "progress": ""
+ },
+ {
+  "id": "m062",
+  "title": "Exploring the castle's old fortress walls",
+  "state": "active",
+  "parent": "m050",
+  "progress": ""
+ },
+ {
+  "id": "m063",
+  "title": "The secret passage behind the tapestry",
+  "state": "active",
+  "parent": "m062",
+  "progress": ""
+ },
+ {
+  "id": "m064",
+  "title": "Night patrol on the battlements (prefect duty)",
+  "state": "active",
+  "parent": "m062",
+  "progress": ""
+ },
+ {
+  "id": "m065",
+  "title": "Mapping the castle's moving rooms",
+  "state": "active",
+  "parent": "m062",
+  "progress": ""
+ },
+ {
+  "id": "m066",
+  "title": "Climbing the bell tower for the view",
+  "state": "active",
+  "parent": "m062",
+  "progress": ""
+ },
+ {
+  "id": "m067",
+  "title": "The black lake below the castle",
+  "state": "active",
+  "parent": "m050",
+  "progress": ""
+ },
+ {
+  "id": "m068",
+  "title": "First-year boat crossing, and every crossing since",
+  "state": "active",
+  "parent": "m067",
+  "progress": "",
+  "items": [
+   "boat"
+  ]
+ },
+ {
+  "id": "m069",
+  "title": "Taking the little boats across at the start of term",
+  "state": "active",
+  "parent": "m068",
+  "progress": ""
+ },
+ {
+  "id": "m070",
+  "title": "Rowing lessons with the groundskeeper",
+  "state": "active",
+  "parent": "m068",
+  "progress": ""
+ },
+ {
+  "id": "m071",
+  "title": "Night crossing with lanterns for the welcome feast",
+  "state": "active",
+  "parent": "m068",
+  "progress": ""
+ },
+ {
+  "id": "m072",
+  "title": "The creature that lives in the lake",
+  "state": "active",
+  "parent": "m067",
+  "progress": ""
+ },
+ {
+  "id": "m073",
+  "title": "Feeding the giant squid toast at breakfast",
+  "state": "active",
+  "parent": "m072",
+  "progress": ""
+ },
+ {
+  "id": "m074",
+  "title": "Watching the merfolk lights at night",
+  "state": "active",
+  "parent": "m072",
+  "progress": ""
+ },
+ {
+  "id": "m075",
+  "title": "Lake creatures chapter for the magical creatures class",
+  "state": "active",
+  "parent": "m072",
+  "progress": ""
+ },
+ {
+  "id": "m076",
+  "title": "Summer days by the water",
+  "state": "active",
+  "parent": "m067",
+  "progress": ""
+ },
+ {
+  "id": "m077",
+  "title": "Swimming at the shallow end in June",
+  "state": "active",
+  "parent": "m076",
+  "progress": ""
+ },
+ {
+  "id": "m078",
+  "title": "Skipping stones contest with friends",
+  "state": "active",
+  "parent": "m076",
+  "progress": ""
+ },
+ {
+  "id": "m079",
+  "title": "Picnic on the lake shore after exams",
+  "state": "active",
+  "parent": "m076",
+  "progress": ""
+ },
+ {
+  "id": "m080",
+  "title": "Ice skating on the frozen lake in January",
+  "state": "active",
+  "parent": "m076",
+  "progress": ""
+ },
+ {
+  "id": "m081",
+  "title": "Write back to grandma about the holidays",
+  "state": "active",
+  "parent": null,
+  "progress": ""
+ },
+ {
+  "id": "m082",
+  "title": "Replace the cracked wand handle",
+  "state": "done",
+  "parent": null,
+  "progress": ""
+ },
+ {
+  "id": "m083",
+  "title": "Buy new school robes in the village",
+  "state": "done",
+  "parent": null,
+  "progress": ""
+ },
+ {
+  "id": "m084",
+  "title": "Get the cat a collar bell",
+  "state": "emerging",
+  "parent": null,
+  "progress": ""
+ },
+ {
+  "id": "m085",
+  "title": "Try out for the school choir",
+  "state": "cancelled",
+  "parent": null,
+  "progress": ""
+ },
+ {
+  "id": "m086",
+  "title": "Pen pal from the school across the sea",
+  "state": "dormant",
+  "parent": null,
+  "progress": ""
+ },
+ {
+  "id": "m087",
+  "title": "Learn to play wizard chess properly",
+  "state": "active",
+  "parent": null,
+  "progress": ""
+ },
+ {
+  "id": "m088",
+  "title": "Fix the squeaky trunk hinge",
+  "state": "waiting",
+  "parent": null,
+  "progress": ""
+ },
+ {
+  "id": "m089",
+  "title": "My cat Moss, who sleeps on the common-room armchair",
+  "state": "active",
+  "parent": "m045",
+  "progress": "",
+  "items": [
+   "cat"
+  ]
+ },
+ {
+  "id": "m090",
+  "title": "Moss keeps stealing socks from the dormitory",
+  "state": "active",
+  "parent": "m089",
+  "progress": ""
+ },
+ {
+  "id": "m091",
+  "title": "Taking Moss to the creature keeper for a check-up",
+  "state": "active",
+  "parent": "m089",
+  "progress": ""
+ },
+ {
+  "id": "m092",
+  "title": "My own little book corner by the dormitory window",
+  "state": "active",
+  "parent": "m045",
+  "progress": "",
+  "items": [
+   "bookshelf"
+  ]
+ },
+ {
+  "id": "m093",
+  "title": "Organising my spell books by colour",
+  "state": "active",
+  "parent": "m092",
+  "progress": ""
+ },
+ {
+  "id": "m094",
+  "title": "Swapping novels with my roommate",
+  "state": "active",
+  "parent": "m092",
+  "progress": ""
+ },
+ {
+  "id": "m095",
+  "title": "Decorating the dormitory for the winter holidays",
+  "state": "active",
+  "parent": "m045",
+  "progress": ""
+ },
+ {
+  "id": "m096",
+  "title": "Quiet corner by the fire for writing letters home",
+  "state": "active",
+  "parent": "m045",
+  "progress": ""
+ }
+]

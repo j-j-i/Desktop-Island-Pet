@@ -15,6 +15,7 @@ import { floorsFor, SIDE, TILE } from '../rules.js';
 import { background, makeContext, plinth, strata, TOP_LAYERS, worldSeed } from '../scene.js';
 import { office, shop, studio } from '../tones.js';
 import { planPlace, STATIONS } from '../plan.js';
+import { castleHall } from './castle.js';
 import { makeCoast } from './coast.js';
 import { homeRoom, ROOM_KINDS } from './home.js';
 import { BUILDING_KINDS, FIT, OUTDOOR } from './kinds.js';
@@ -282,7 +283,13 @@ export function buildPlace(world, { logo = null, items = new Map() } = {}) {
     }
   });
   // 楼：挨着站在高台上，楼层矮一点。有公司标志的那一处放写字楼，小铺子给有咖啡机的那一处，其余按件数填
-  const lots = [
+  // 世界风格 castle：三处都换成石头的厅堂（core/place/castle.js），同样按件数定层数
+  const castle = built?.style === 'castle';
+  const lots = castle ? [
+    (p) => castleHall(b, ctx, p, -11.2, 5.2, 5.8, 5.8),
+    (p) => castleHall(b, ctx, p, -5.1, 6.9, 4.0, 4.5),
+    (p) => castleHall(b, ctx, p, -11.6, -3.8, 3.6, 3.55, { fh: 1.35 }),
+  ] : [
     (p) => office(b, ctx, p, -11.2, 5.2, 5.8, 5.8, { gh: OG, fh: OF }),
     (p) => studio(b, ctx, p, -5.1, 6.9, 4.0, 4.5, { gh: OG, fh: OF }),
     (p) => shop(b, ctx, p, -11.6, -3.8, 3.6, 3.55, floorsFor(p.count) > 2 ? { fh: 1.45 } : {}),   // 站在前面，三层以上压矮一点

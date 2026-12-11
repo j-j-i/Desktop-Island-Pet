@@ -7,6 +7,8 @@
   html, body { margin: 0; height: 100%; background: #EFE9E1; }
   body { display: grid; place-items: center; }
   canvas { image-rendering: pixelated; }
+  html.clear, html.clear body { background: transparent; overflow: hidden; }
+  html.clear canvas { width: 100vw !important; height: 100vh !important; object-fit: contain; }
 </style>
 <script type="importmap">
 { "imports": { "three": "/three/build/three.module.js", "three/addons/": "/three/examples/jsm/" } }
