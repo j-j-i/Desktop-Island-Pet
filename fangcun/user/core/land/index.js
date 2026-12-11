@@ -1,3 +1,4 @@
+// Modified in the j-j-i/Desktopisland fork (2026-12): worlds whose biggest matter has style 'castle' use Castle Lake (castlelake.js). Original by @chaos-xxl.
 // 千人千面（61 号）：件数最多的那件大事定这是一个什么样的地方（地形），另外两件按调性改这个地方的某一部分。
 //   街角 → 山城（place/index.js，第 3 轮的那种）   海边 → 海岛   雪山 → 大雪山   草地 → 田园
 //   室内房间 → 大屋（家里有孩子或狗）或城里的一套（没有）   运动场 → 环湖   森林 → 暂时也是山城（林谷还没做）

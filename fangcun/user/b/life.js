@@ -1,3 +1,4 @@
+// Modified in the j-j-i/Desktopisland fork (2026-12): walkers and the 'brooms' actor (walker.js). Original by @chaos-xxl.
 // B 的动态：让世界活起来，但不表示任何状态，也不跟真实的时间、天气走（53 号：时间过去世界不变）。
 // 每次打开都从同一个时刻开始，播同样的循环：
 //   风：树叶、藤、松针按高度轻轻摆

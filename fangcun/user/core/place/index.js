@@ -1,3 +1,4 @@
+// Modified in the j-j-i/Desktopisland fork (2026-12): castle-style lots are drawn as castle halls (castle.js). Original by @chaos-xxl.
 // 0.2 融合：一个地方，竖着叠，不横着分（D-225；规则见 COMPOSE.md）。
 // 哪件大事放在这个地方的哪一部分由 plan.js 定；这里按部分去画，每一部分按它那件大事的调性长成不同的样子：
 //   back   后左的高台：街角 → 楼挨着站在台面上；森林、草地或空着 → 台面按调性长东西。有楼或有家时是石砌的，都没有时是一道石崖

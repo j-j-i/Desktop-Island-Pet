@@ -1,3 +1,4 @@
+// Modified in the j-j-i/Desktopisland fork (2026-12): tilt/zoom/pan camera, ?clear=1 transparent mode, ?fps cap, walkers. Original by @chaos-xxl.
 // B：three.js（r187，WebGL）实时光照加像素化。和 A 用同一堆积木、同一个镜头和太阳：
 // 显卡按真实光照把场景画在 480×400 上（官方的 RenderPixelatedPass，带法线和深度描边），再整数倍放大。
 // 砖缝、木纹这类图案用 A 的同一套图案函数生成贴图；雪山的雪和岩石按顶点着色。

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Modified in the j-j-i/Desktopisland fork (2026-12): a matter's style is carried into world.json. Original by @chaos-xxl.
 // 从事情库算出 world.json（0.3 的骨架算法；虚构的人和用户自己的库用的是同一套）：
 //   node fangcun/user/derive.mjs <目录> [<目录> ...]    虚构的人：读 <目录>/matters.json，写 <目录>/world.json
 //   用户自己的库走 grow.mjs：读本机的快照和判断，写 world.auto.json（见 JUDGE.md）

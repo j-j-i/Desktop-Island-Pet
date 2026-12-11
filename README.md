@@ -1,3 +1,72 @@
+> [!NOTE]
+> **This is a fork.** It is [j-j-i/Desktopisland](https://github.com/j-j-i/Desktopisland), a personal fork of [**chaos-xxl/protocol-chaos**](https://github.com/chaos-xxl/protocol-chaos) by [@chaos-xxl](https://github.com/chaos-xxl) (Xue Xinglong). OpenWorld, Protocol Chaos and everything below the line are their work. This fork adds a castle world, people who walk and fly, and camera controls for running a world as a desktop pet. The changes are listed in [What this fork adds](#what-this-fork-adds); the original README follows them, unchanged.
+
+## What this fork adds
+
+<p align="center">
+  <img src="docs/fork/castle-lake.jpg" width="100%" alt="A small 3D world: a stone castle with slate-roofed towers on a rock crag, a lit room cut into the cliff below it, a dark lake with lantern-lit rowing boats and a waterfall over the edge, stone stairs up the cliff, a snowy mountain with an owl tower, a pitch with golden goal hoops, a pine forest, and robed people walking and flying on brooms.">
+</p>
+
+All of it is in the `castle-lake` branch. Everything new follows the original's rules in [COMPOSE.md](fangcun/user/COMPOSE.md): it is built from blocks in code, with no 3D model files, and uses fictional data only.
+
+### A new world: the magic school, on a new landform called Castle Lake
+
+- **[examples/wizard/](fangcun/user/examples/wizard/)** is an eighth example person: Wren, a fictional student at an original school of magic. Their 95 matters grow into the world above. Wren and the school are made up, and the world copies no film, book or game.
+- **[core/land/castlelake.js](fangcun/user/core/land/castlelake.js)** is a new landform, used when the biggest matter has `"style": "castle"`. It does not reuse the hill town:
+  - **Back left:** a rock crag with the school's halls on top, joined by crenellated walls and a gatehouse.
+  - **In the crag:** a lit common room cut into the cliff face.
+  - **Front left:** a lake with rowing boats carrying lanterns, fish, a jetty, and a waterfall over the front edge.
+  - **Back right:** a snowy mountain with snow falling, the owl tower on a ledge, and a stone viaduct to the castle.
+  - **Middle right:** a pitch for the goal hoops.
+  - **Front right:** a pine forest.
+  - Stone stairs with lanterns climb from the shore to the gate.
+- **[core/place/castle.js](fangcun/user/core/place/castle.js)** draws a stone castle hall: arched lit windows, string courses, a steep roof with a bell cote, and turrets. Floors follow the matter counts, like every other building. It is also used for hill-town lots whose matter has the castle style.
+- **Custom items** in [examples/wizard/user/items/](fangcun/user/examples/wizard/user/items/): `wizard_castle`, `owl_tower` and `goal_hoops`. All three pass `fangcun.mjs item`.
+
+### People: walkers and broom riders
+
+- **[b/walker.js](fangcun/user/b/walker.js)** adds small people who walk the world. It works in any world, with `?walkers=1…6` and `?walkerStyle=robes` for robes and pointed hats.
+  - They walk on every walkable area: paths, beaches, piers, lawns and courtyards.
+  - They climb steps, find their way around obstacles, and stop for a while between walks.
+  - Each one picks spots away from where the others are or are heading, so they spread out.
+- **Broom riders** are a new actor, `brooms`. Each rider loops round its own spot, rising, dipping and leaning into turns. Castle Lake has five: over the pitch, the lake, the forest, the castle and the mountain.
+
+### Camera and display, for running a world as a desktop pet
+
+All of these are in the B viewer, [b/main.js](fangcun/user/b/main.js):
+
+- **Camera:** drag up and down to tilt the camera between 12° and 80°. Scroll or pinch to zoom toward the cursor, up to 4×. Drag to pan when zoomed in, and double-click to reset.
+- **`?clear=1`:** a transparent background with the buttons hidden, so the world can float over the desktop.
+- **`?fps=`:** caps the frame rate to save battery.
+- **Share card:** it now keeps the tilt, zoom and pan as well as the turn.
+
+Without these parameters, the seven original worlds look and behave as before. Castle Lake applies only to castle-style worlds, and the people appear only when asked for. A small Electron app, Desk Island, shows any of the worlds floating in a corner of the desktop. It lives outside this repository for now.
+
+### Files changed
+
+| File | Change |
+|---|---|
+| `fangcun/user/core/land/castlelake.js` | new: the Castle Lake landform |
+| `fangcun/user/core/place/castle.js` | new: the stone castle hall |
+| `fangcun/user/b/walker.js` | new: walkers and broom riders |
+| `fangcun/user/examples/wizard/` | new: the eighth example world and its three custom items |
+| `fangcun/user/core/land/index.js` | castle-style worlds use Castle Lake |
+| `fangcun/user/core/place/index.js` | castle-style hill-town lots use castle halls |
+| `fangcun/user/derive.mjs` | a matter's `style` is carried into world.json |
+| `fangcun/user/b/main.js`, `index.html`, `life.js` | camera, transparent mode, frame-rate cap, people |
+
+### Checked as CONTRIBUTING.md asks
+
+- `npm test` passes: 74 of 74 storage tests, and 85 of 86 conformance tests with none failing.
+- The seven original example worlds load with no errors.
+- Castle Lake was looked at from all four directions (`?az=0`, `90`, `180`, `270`).
+
+### Credit and licence
+
+OpenWorld and Protocol Chaos are by [@chaos-xxl](https://github.com/chaos-xxl), © 2026 Xue Xinglong, under the [Apache License 2.0](LICENSE); see [NOTICE](NOTICE). This fork keeps that licence and that notice. The changes it makes are offered under the same licence, and each original file it changes says so at the top. To follow the project, or to help build it, go to [the original repository](https://github.com/chaos-xxl/protocol-chaos).
+
+---
+
 <p align="center">
   <a href="https://chaos-xxl.github.io/protocol-chaos/">
     <picture>
