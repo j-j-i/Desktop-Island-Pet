@@ -5,7 +5,7 @@
 <p align="center"><sub>Built on <a href="https://github.com/chaos-xxl/protocol-chaos"><b>OpenWorld</b></a> by <a href="https://github.com/chaos-xxl">@chaos-xxl</a>. See <a href="#credit">Credit</a>.</sub></p>
 
 <p align="center">
-  <img src="docs/fork/desktop.jpg" width="100%" alt="A Mac desktop with a small 3D island floating in the bottom-right corner, on top of the wallpaper, with no window frame around it.">
+  <img src="docs/fork/desktop.jpg" width="100%" alt="A Mac desktop with a lake-and-mountains wallpaper. In the bottom-right corner the castle world floats on top of the wallpaper as a small 3D island, with no window frame or background around it.">
 </p>
 
 [OpenWorld](https://github.com/chaos-xxl/protocol-chaos) grows a small 3D world from a person's life and shows it in a web browser. Desk Island takes it **out of the browser and onto the desktop**. The island floats in a corner of your screen, above your other windows, with no frame or background, while you work.
