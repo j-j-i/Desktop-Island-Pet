@@ -1,0 +1,13 @@
+{
+  "name": "desk-island",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An OpenWorld island that floats on top of your desktop.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}
